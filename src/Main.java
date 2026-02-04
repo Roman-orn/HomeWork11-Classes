@@ -15,5 +15,6 @@ public class Main {
         bob.changeProfession("Programmer");
         System.out.println("Information after");
         bob.printInfo();
+
     }
 }
